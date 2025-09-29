@@ -58,9 +58,9 @@ You should see output similar to this:
 
 To test from Apex, Flow and other tools within your Salesforce org you must deploy the code and import it into your org. 
 
-First, create a `runtime.txt` file to specify the Python version for Heroku:
+First, create a `.python-version` file to specify the Python version for Heroku:
 ```
-python-3.11.4
+3.11
 ```
 
 The following commands create a Heroku application and configure the Heroku Integration add-on.
